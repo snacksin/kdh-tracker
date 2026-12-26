@@ -19,6 +19,9 @@ Instead, [`api/index.js`](api/index.js) is a Node.js serverless function that
 limit. [`vercel.json`](vercel.json) bundles the HTML into the function via
 `includeFiles` and rewrites `/` to the function.
 
+The tab icon is a blue tiger: `favicon.svg`, with `favicon-48.png` as a fallback
+and `apple-touch-icon.png` for phone home screens. Plain static files.
+
 ## Deploy
 
 ```bash
